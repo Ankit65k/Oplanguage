@@ -60,4 +60,3 @@ source code -> Lexer -> tokens -> Parser -> syntax tree -> Interpreter -> result
 - One statement per line
 - Variable names can contain letters only
 
-<img width="722" height="287" alt="image" src="https://github.com/user-attachments/assets/447cdd67-04f3-4362-a473-17cc6ca3920d" />
